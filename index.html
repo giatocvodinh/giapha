@@ -1268,6 +1268,88 @@ hr{height:0;border-top-width:1px}
             #print-genealogy tr { break-inside:avoid; page-break-inside:avoid; }
         }
     </style>
+<style id="cloud-theme">
+        .cloud-bar {
+            background: #fffdf7; color:#231b15; border-bottom:1px solid #dcccab;
+        }
+        .cloud-bar-inner {
+            max-width:80rem; margin:auto; padding:.6rem 1rem; display:flex; align-items:center;
+            justify-content:space-between; flex-wrap:wrap; gap:.55rem;
+        }
+        .cloud-bar-indicator { display:flex; flex-wrap:wrap; column-gap:.65rem; align-items:baseline; min-width:0; }
+        .cloud-bar-indicator strong { color:#6d1417; font-size:.94rem; font-weight:700; }
+        .cloud-bar-indicator span { color:#54453a; font-size:.8rem; }
+        .cloud-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.45rem; }
+        .cloud-actions > button + button { margin-left:.15rem; }
+        .cloud-bar button, .cloud-modal button {
+            min-height:42px; padding:.45rem .8rem; border-radius:.65rem; border:1px solid #d5bd89;
+            background:#f9f4e6; color:#592224; font-weight:650; font-size:.9rem;
+        }
+        .cloud-bar button:hover,.cloud-modal button:hover { border-color:#a78039; background:#f6ebce; }
+        .cloud-bar .cloud-primary,.cloud-modal .cloud-primary { background:#7b1113; border-color:#7b1113; color:#fffdf7; }
+        .cloud-bar .cloud-primary:hover,.cloud-modal .cloud-primary:hover { background:#560a0b; color:#fff; }
+        .cloud-modal button:disabled,.cloud-bar button:disabled { opacity:.65; cursor:wait; }
+        .cloud-modal {
+            position:fixed; inset:0; align-items:center; justify-content:center; padding:1rem;
+            background:rgba(25,13,9,.68);
+        }
+        .cloud-modal-card {
+            width:min(100%,43rem); background:#fffdf7; color:#231b15; border:1px solid #b58d37;
+            border-radius:1rem; box-shadow:0 20px 64px rgb(28 14 5/.28); overflow:hidden;
+        }
+        .cloud-modal-header {
+            background:#7b1113; color:#fffdf7; padding:.9rem 1.15rem; display:flex;
+            align-items:center; justify-content:space-between; gap:1rem; border-bottom:2px solid #c59b27;
+        }
+        .cloud-modal-header h2 { font:700 1.35rem Vietnamese Serif, Georgia, serif; }
+        .cloud-modal-header p { font-size:.8rem; color:#f2da99; }
+        .cloud-modal-body { padding:1rem; min-height:0; overflow:auto; font-size:.9rem; }
+        .cloud-modal p { overflow-wrap:anywhere; }
+        .cloud-feedback { padding:.65rem .75rem; border-radius:.65rem; background:#edf5eb; color:#284e35; margin-bottom:.65rem; }
+        .cloud-feedback[data-tone="error"] { background:#fcf0ed; color:#791c1d; }
+        .cloud-form { display:grid; gap:.38rem; }
+        .cloud-form p { margin-bottom:.4rem; }
+        .cloud-form label,.cloud-panel > label { font-weight:650; margin-top:.2rem; }
+        .cloud-form input:not([type="checkbox"]),.cloud-form select,.cloud-form textarea,.cloud-inline input {
+            appearance:auto; min-width:0; min-height:42px; width:100%; border:1px solid #ddc89d; border-radius:.6rem;
+            background:#fffaf0; padding:.5rem .6rem; color:#231b15;
+        }
+        .cloud-form textarea { min-height:100px; }
+        .cloud-form .cloud-actions { margin-top:.3rem; }
+        .cloud-form > button[type="submit"] { justify-self:start; margin-top:.2rem; }
+        .cloud-session-summary {
+            display:flex; justify-content:space-between; align-items:flex-start; gap:.5rem;
+            padding:0 0 .7rem; border-bottom:1px solid #ede3ca; margin-bottom:.6rem;
+        }
+        .cloud-session-summary p { font-size:.8rem; color:#54453a; }
+        .cloud-panel { border:1px solid #e0d2b4; background:#fffcf5; border-radius:.75rem; padding:.7rem; margin-top:.65rem; }
+        .cloud-panel h3,.cloud-panel summary { font-weight:700; color:#6e1718; }
+        .cloud-panel summary { cursor:pointer; }
+        .cloud-panel p,.cloud-panel .cloud-actions { margin-top:.35rem; }
+        .cloud-panel > button,.cloud-panel > .cloud-form { margin-top:.55rem; }
+        .cloud-draft-panel { border-top:1px solid #ede3ca; padding-top:.5rem; margin-top:.6rem; }
+        .cloud-inline { display:flex; gap:.5rem; margin-top:.4rem; }
+        .cloud-inline input { flex:1; }
+        .cloud-inline button { flex-shrink:0; }
+        .cloud-checkbox { display:flex; gap:.5rem; align-items:center; min-height:40px; }
+        .cloud-checkbox input { width:1.05rem; height:1.05rem; accent-color:#7b1113; margin:0 .45rem 0 0; }
+        .cloud-list { margin-top:.5rem; display:grid; gap:.5rem; }
+        .cloud-list article { border:1px solid #ede3ca; background:#fff; border-radius:.6rem; padding:.58rem .65rem; }
+        .cloud-list article > strong { color:#6e1718; }
+        .cloud-list-meta { color:#655444; font-size:.78rem; }
+        .cloud-list-message { white-space:pre-wrap; margin:.35rem 0; }
+        .cloud-empty { padding:.85rem 1rem; border:1px dashed #c59b27; border-radius:.7rem; margin:0 0 .7rem; color:#54453a; }
+        body.cloud-read-mode .device-write-control { display:none!important; }
+        @media(max-width:639px) {
+            .cloud-bar-inner { padding:.48rem .8rem; flex-wrap:nowrap; }
+            .cloud-bar-inner .cloud-actions { flex-shrink:0; }
+            .cloud-bar-indicator { display:block; }
+            .cloud-bar-indicator span { display:block; }
+            .cloud-modal { padding:.55rem; }
+            .cloud-form input,.cloud-form select,.cloud-form textarea { font-size:16px; }
+            body.cloud-draft-mode .cloud-bar-inner { flex-wrap:wrap; }
+        }
+</style>
 </head>
 <body class="antialiased selection:bg-son selection:text-giay">
     <a class="skip-link" href="#cay-gia-pha">Đến phần tra cứu gia phả</a>
@@ -1320,7 +1402,7 @@ hr{height:0;border-top-width:1px}
                     </button>
                     <button id="font-size-toggle" type="button" aria-pressed="false" class="px-3 py-2 rounded-xl border border-dong/70 bg-son-dark/80 hover:bg-son-dark text-xs font-bold transition shadow-sm" title="Bật/tắt chữ lớn cho dễ đọc" aria-label="Chữ lớn">A+<span class="header-action-label"> Chữ lớn</span></button>
                     <!-- Nút Chuyển Chế Độ Chỉnh Sửa (chỉ trên máy này, không phải đăng nhập) -->
-                    <button id="admin-mode-toggle" type="button" aria-label="Chỉnh sửa trên thiết bị này" aria-pressed="false" class="flex items-center gap-2 px-3.5 py-2 rounded-xl border border-dong/70 bg-son-dark/80 hover:bg-son-dark text-xs font-semibold transition shadow-sm" title="Bật hoặc tắt chỉnh sửa trên thiết bị này">
+                    <button id="admin-mode-toggle" type="button" aria-label="Chỉnh sửa trên thiết bị này" aria-pressed="false" class="device-write-control flex items-center gap-2 px-3.5 py-2 rounded-xl border border-dong/70 bg-son-dark/80 hover:bg-son-dark text-xs font-semibold transition shadow-sm" title="Bật hoặc tắt chỉnh sửa trên thiết bị này">
                         <span id="admin-status-dot" class="w-2.5 h-2.5 rounded-full bg-gray-400"></span>
                         <span id="admin-status-label" class="text-giay">Chế độ Xem</span>
                         <i id="admin-lock-icon" class="fa-solid fa-lock text-dong-light"></i>
@@ -1344,6 +1426,19 @@ hr{height:0;border-top-width:1px}
     </header>
 
     <main id="main-content">
+        <aside class="cloud-bar no-print" aria-label="Bản gia phả đang mở">
+            <div class="cloud-bar-inner">
+                <div class="cloud-bar-indicator">
+                    <strong id="cloud-mode-title">Gia phả trên thiết bị</strong>
+                    <span id="cloud-mode-description">Mở kho chung để xem bản gia phả đã duyệt.</span>
+                </div>
+                <div class="cloud-actions">
+                    <button id="cloud-draft-controls" type="button" class="cloud-primary hidden">Đăng bản đang sửa</button>
+                    <button id="cloud-open" type="button" aria-controls="cloud-modal">Kho chung</button>
+                </div>
+            </div>
+        </aside>
+
     <!-- 2. HERO SECTION (IMPERIAL VIETNAMESE HERITAGE) -->
     <section id="hero-section" class="relative overflow-hidden bg-gradient-to-b from-son-dark via-son to-[#520A0C] text-giay py-16 sm:py-24 border-b-4 border-dong">
         <!-- Trống đồng Đông Sơn xoay chậm làm nền -->
@@ -1654,7 +1749,7 @@ hr{height:0;border-top-width:1px}
 
                         <!-- Dropdown Sao lưu / Phục hồi JSON -->
                         <div class="relative inline-block">
-                            <button type="button" id="btn-data-menu" aria-expanded="false" aria-controls="data-menu-dropdown" class="px-3.5 py-2.5 rounded-xl bg-giay border border-dong/60 text-muc font-semibold text-xs sm:text-sm hover:border-son transition flex items-center gap-1.5">
+                            <button type="button" id="btn-data-menu" aria-expanded="false" aria-controls="data-menu-dropdown" class="device-write-control px-3.5 py-2.5 rounded-xl bg-giay border border-dong/60 text-muc font-semibold text-xs sm:text-sm hover:border-son transition flex items-center gap-1.5">
                                 <i class="fa-solid fa-database text-son" aria-hidden="true"></i> Dữ Liệu
                                 <i class="fa-solid fa-chevron-down text-[10px]" aria-hidden="true"></i>
                             </button>
@@ -1734,6 +1829,7 @@ hr{height:0;border-top-width:1px}
             </div>
 
             <!-- CHẾ ĐỘ 1: SƠ ĐỒ CÂY PHẢ HỆ SVG TRỰC QUAN -->
+            <p id="cloud-empty-state" class="cloud-empty hidden">Kho chung chưa có gia phả. Người duyệt có thể tạo bản đầu tiên từ dữ liệu trên thiết bị.</p>
             <div id="tree-viewport" aria-label="Sơ đồ quan hệ gia phả" class="tree-viewport w-full h-[600px] sm:h-[680px] rounded-2xl imperial-border">
                 <div id="tree-stage" class="tree-stage">
                     <svg id="tree-svg-lines" class="absolute top-0 left-0 pointer-events-none"></svg>
@@ -2026,7 +2122,7 @@ hr{height:0;border-top-width:1px}
                         “Con cháu thành tâm kính bái, cầu mong Tiên tổ phù hộ độ trì cho toàn gia tộc bình an, hưng thịnh.”
                     </p>
 
-                    <button type="button" id="btn-offer-incense" class="w-full py-3 px-5 rounded-xl bg-dong text-muc font-bold text-sm hover:bg-dong-light transition shadow-lg flex items-center justify-center gap-2">
+                    <button type="button" id="btn-offer-incense" class="device-write-control w-full py-3 px-5 rounded-xl bg-dong text-muc font-bold text-sm hover:bg-dong-light transition shadow-lg flex items-center justify-center gap-2">
                         <i class="fa-solid fa-hands-praying" aria-hidden="true"></i>
                         <span>Thắp Nén Tâm Nhang Bái Tổ</span>
                     </button>
@@ -2044,7 +2140,7 @@ hr{height:0;border-top-width:1px}
                 </h4>
 
                 <!-- Form viết lưu bút -->
-                <form id="guestbook-form" class="bg-giay p-4 rounded-xl border border-dong/40 space-y-3 mb-6">
+                <form id="guestbook-form" class="device-write-control bg-giay p-4 rounded-xl border border-dong/40 space-y-3 mb-6">
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         <input type="text" id="gb-name" maxlength="120" required placeholder="Họ và tên (VD: Võ Đình Khang) *" class="w-full px-3.5 py-2 rounded-xl bg-white border border-dong/50 text-sm focus:outline-none focus:border-son">
                         <input type="text" id="gb-branch" maxlength="160" required placeholder="Đời / Chi / Nơi cư trú (VD: Đời 5 - Hà Nội) *" class="w-full px-3.5 py-2 rounded-xl bg-white border border-dong/50 text-sm focus:outline-none focus:border-son">
@@ -2096,7 +2192,7 @@ hr{height:0;border-top-width:1px}
                 <a id="facebook-page-link" href="#" target="_blank" rel="noopener noreferrer" class="hidden items-center gap-2 px-4 py-2.5 rounded-xl bg-[#1877F2] hover:bg-[#1667d9] text-sm font-bold transition shadow-sm">
                     <i class="fa-brands fa-facebook-f" aria-hidden="true"></i> Fanpage / Nhóm dòng họ trên Facebook
                 </a>
-                <button id="facebook-set-link-btn" type="button" class="px-4 py-2.5 rounded-xl border border-dong/70 hover:bg-son-dark text-sm font-semibold transition">
+                <button id="facebook-set-link-btn" type="button" class="device-write-control px-4 py-2.5 rounded-xl border border-dong/70 hover:bg-son-dark text-sm font-semibold transition">
                     <i class="fa-brands fa-facebook-f mr-1.5 text-dong-light" aria-hidden="true"></i><span id="facebook-set-link-label">Gắn link Fanpage / Nhóm Facebook</span>
                 </button>
             </div>
@@ -2105,6 +2201,122 @@ hr{height:0;border-top-width:1px}
             </div>
         </div>
     </footer>
+
+    <div id="cloud-modal" class="cloud-modal hidden" role="dialog" aria-modal="true" aria-labelledby="cloud-title">
+        <div class="cloud-modal-card">
+            <div class="cloud-modal-header">
+                <div>
+                    <h2 id="cloud-title">Kho gia phả chung</h2>
+                    <p>Võ Đình Tộc</p>
+                </div>
+                <button id="cloud-close" type="button" aria-label="Đóng kho gia phả">Đóng</button>
+            </div>
+            <div class="cloud-modal-body">
+                <p id="cloud-feedback" class="cloud-feedback hidden" role="status" aria-live="polite"></p>
+                <div id="cloud-connection-loading" class="hidden" role="status">Đang kết nối Firebase…</div>
+                <form id="cloud-login-form" class="cloud-form hidden">
+                    <p>Bản dùng chung dành cho tài khoản được dòng họ cấp quyền.</p>
+                    <label for="cloud-email">Email</label>
+                    <input id="cloud-email" type="email" autocomplete="username" maxlength="160" required>
+                    <label for="cloud-password">Mật khẩu</label>
+                    <input id="cloud-password" type="password" autocomplete="current-password" required>
+                    <div class="cloud-actions">
+                        <button id="cloud-sign-in" class="cloud-primary" type="submit">Đăng nhập</button>
+                        <button id="cloud-password-reset" type="button">Gửi email đặt lại mật khẩu</button>
+                    </div>
+                </form>
+                <div id="cloud-session" class="hidden">
+                    <div class="cloud-session-summary">
+                        <div>
+                            <strong id="cloud-session-role"></strong>
+                            <p id="cloud-session-email"></p>
+                            <p id="cloud-session-version"></p>
+                        </div>
+                        <button id="cloud-sign-out" type="button">Đăng xuất</button>
+                    </div>
+                    <div id="cloud-waiting-role" class="cloud-panel hidden">
+                        <p>Tài khoản đã đăng nhập. Hãy gửi mã UID dưới đây cho người quản trị để được cấp quyền.</p>
+                        <label for="cloud-current-uid">UID Firebase</label>
+                        <div class="cloud-inline">
+                            <input id="cloud-current-uid" type="text" readonly>
+                            <button id="cloud-copy-uid" type="button">Sao chép</button>
+                        </div>
+                    </div>
+                    <div id="cloud-open-actions" class="cloud-actions hidden">
+                        <button id="cloud-show-tree" class="cloud-primary" type="button">Mở gia phả chung</button>
+                        <button id="cloud-return-local" type="button">Mở bản trên thiết bị</button>
+                    </div>
+                    <div id="cloud-contributor-panel" class="cloud-panel hidden">
+                        <h3>Gửi đề xuất</h3>
+                        <p id="cloud-contributor-branch"></p>
+                        <form id="cloud-proposal-form" class="cloud-form">
+                            <label for="cloud-proposal-person">Hồ sơ cần bổ sung</label>
+                            <select id="cloud-proposal-person"></select>
+                            <label for="cloud-proposal-message">Nội dung đề xuất và nguồn đối chiếu</label>
+                            <textarea id="cloud-proposal-message" rows="4" maxlength="2000" required></textarea>
+                            <button id="cloud-send-proposal" type="submit" class="cloud-primary">Gửi người duyệt</button>
+                        </form>
+                        <h3>Đề xuất đã gửi</h3>
+                        <button id="cloud-editor-refresh" type="button">Làm mới</button>
+                        <div id="cloud-editor-proposals" class="cloud-list"></div>
+                    </div>
+                    <div id="cloud-reviewer-panel" class="hidden">
+                        <section class="cloud-panel">
+                            <h3>Biên tập và xuất bản</h3>
+                            <p>Bản chia sẻ hiển thị cây, quan hệ và lịch giỗ. Thông tin chi tiết và lưu bút nằm trong bản người duyệt.</p>
+                            <div class="cloud-actions">
+                                <button id="cloud-draft-from-shared" class="cloud-primary" type="button">Biên tập bản đang dùng</button>
+                                <button id="cloud-draft-from-local" type="button">Tạo bản nháp từ thiết bị</button>
+                            </div>
+                            <div id="cloud-draft-panel" class="cloud-draft-panel hidden">
+                                <p id="cloud-draft-proposal"></p>
+                                <form id="cloud-publish-form" class="cloud-form">
+                                    <label for="cloud-publish-note">Ghi chú thay đổi</label>
+                                    <input id="cloud-publish-note" maxlength="400" placeholder="Ví dụ nhập phả ký đã đối chiếu">
+                                    <button id="cloud-publish" class="cloud-primary" type="submit">Đăng bản đã duyệt</button>
+                                </form>
+                            </div>
+                        </section>
+                        <details id="cloud-review-queue" class="cloud-panel">
+                            <summary>Đề xuất chờ duyệt</summary>
+                            <button id="cloud-admin-refresh" type="button">Làm mới</button>
+                            <div id="cloud-admin-proposals" class="cloud-list"></div>
+                        </details>
+                        <details id="cloud-release-history" class="cloud-panel">
+                            <summary>Lịch sử xuất bản</summary>
+                            <button id="cloud-history-refresh" type="button">Làm mới</button>
+                            <div id="cloud-history-list" class="cloud-list"></div>
+                        </details>
+                        <details id="cloud-account-management" class="cloud-panel">
+                            <summary>Cấp hoặc thu hồi quyền</summary>
+                            <p>Dùng UID của tài khoản đã tạo trong Firebase Authentication.</p>
+                            <form id="cloud-account-form" class="cloud-form">
+                                <label for="cloud-account-uid">UID Firebase</label>
+                                <input id="cloud-account-uid" required maxlength="128" autocomplete="off">
+                                <label for="cloud-account-name">Tên hiển thị</label>
+                                <input id="cloud-account-name" required maxlength="120">
+                                <label for="cloud-account-role">Quyền</label>
+                                <select id="cloud-account-role">
+                                    <option value="viewer">Xem</option>
+                                    <option value="editor">Gửi đề xuất theo chi</option>
+                                    <option value="admin">Duyệt và quản trị</option>
+                                </select>
+                                <label for="cloud-account-branch">Chi phái của người gửi đề xuất</label>
+                                <input id="cloud-account-branch" maxlength="80" placeholder="Ví dụ Đại Chi 1" list="cloud-branch-list">
+                                <datalist id="cloud-branch-list"></datalist>
+                                <label class="cloud-checkbox"><input id="cloud-account-active" type="checkbox" checked> Đang có quyền truy cập</label>
+                                <div class="cloud-actions">
+                                    <button id="cloud-account-save" class="cloud-primary" type="submit">Lưu quyền</button>
+                                    <button id="cloud-accounts-refresh" type="button">Xem tài khoản đã cấp</button>
+                                </div>
+                            </form>
+                            <div id="cloud-accounts-list" class="cloud-list"></div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- MODAL 1: HỒ SƠ CHI TIẾT THÀNH VIÊN -->
     <div id="member-detail-modal" role="dialog" aria-modal="true" aria-label="Hồ sơ phả hệ chi tiết" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/65 backdrop-blur-xs p-4">
@@ -2125,6 +2337,7 @@ hr{height:0;border-top-width:1px}
 
             <div class="bg-giay px-6 py-3.5 border-t border-dong/35 flex flex-wrap justify-between items-center gap-2">
                 <div class="flex flex-wrap gap-2">
+                    <button type="button" id="cloud-propose-profile" class="hidden px-3.5 py-2 rounded-xl bg-ngoc text-giay text-xs font-semibold">Gửi đề xuất bổ sung</button>
                     <button type="button" id="btn-detail-locate" class="px-3.5 py-2 rounded-xl bg-giay-dark text-muc text-xs font-semibold">
                         <i class="fa-solid fa-sitemap" aria-hidden="true"></i> Vị trí trên cây
                     </button>
@@ -2874,24 +3087,32 @@ hr{height:0;border-top-width:1px}
                 saved: 'Dữ liệu lưu trong trình duyệt này. Dùng Dữ liệu để xuất hoặc chuyển bản sao lưu.',
                 temporary: 'Thay đổi chỉ lưu trong phiên này. Hãy xuất bản sao lưu JSON trước khi đóng trang.'
             };
-            byField('storage-note').textContent = notes[storageMode];
+            byField('storage-note').textContent = updateCloudNote() || notes[storageMode];
         }
 
         function commitData(changes, remember = true) {
+            if (cloud.publishing || cloud.mode === 'shared' || (cloud.mode === 'draft' && !cloudIsReviewer())) {
+                showToast('Hãy mở bản được phép biên tập trước khi chỉnh sửa.', 'warning');
+                return false;
+            }
             const previous = { familyData, guestbookData, incenseCount, eventSchedule };
             const next = { ...previous, ...changes };
-            try {
-                if (localStorage.getItem(STATE_KEY) !== persistedState) {
-                    showToast('Gia phả vừa được cập nhật ở thẻ khác. Hãy tải lại trang trước khi lưu.', 'warning');
-                    return false;
+            if (cloud.mode === 'draft') {
+                cloud.draft.dirty = true;
+            } else {
+                try {
+                    if (localStorage.getItem(STATE_KEY) !== persistedState) {
+                        showToast('Gia phả vừa được cập nhật ở thẻ khác. Hãy tải lại trang trước khi lưu.', 'warning');
+                        return false;
+                    }
+                    const serialized = JSON.stringify(next);
+                    localStorage.setItem(STATE_KEY, serialized);
+                    persistedState = serialized;
+                    storageMode = 'saved';
+                } catch {
+                    storageMode = 'temporary';
+                    showToast('Trình duyệt chưa lưu được thay đổi. Hãy xuất bản sao lưu JSON.', 'warning');
                 }
-                const serialized = JSON.stringify(next);
-                localStorage.setItem(STATE_KEY, serialized);
-                persistedState = serialized;
-                storageMode = 'saved';
-            } catch {
-                storageMode = 'temporary';
-                showToast('Trình duyệt chưa lưu được thay đổi. Hãy xuất bản sao lưu JSON.', 'warning');
             }
             ({ familyData, guestbookData, incenseCount, eventSchedule } = next);
             if (remember) undoSnapshot = Object.fromEntries(Object.keys(changes).map(key => [key, previous[key]]));
@@ -3150,6 +3371,7 @@ hr{height:0;border-top-width:1px}
 
             const roots = buildTreeHierarchy();
             if (roots.length === 0) {
+                svgEl.textContent = '';
                 nodesLayer.innerHTML = '<div class="p-10 text-muc-light">Chưa có dữ liệu phả hệ.</div>';
                 return;
             }
@@ -3445,6 +3667,8 @@ hr{height:0;border-top-width:1px}
                 </div>
             `;
 
+            showCloudPart('cloud-propose-profile', cloud.mode === 'shared' && cloud.membership?.role === 'editor' &&
+                cloud.membership.branch === member.branch);
             byField('btn-detail-delete').disabled = !member.parentId;
             showDialog('member-detail-modal', 'close-detail-modal', origin);
         }
@@ -4346,7 +4570,7 @@ hr{height:0;border-top-width:1px}
         }
 
         function initDialogNavigation() {
-            const ids = ['member-detail-modal','member-form-modal','relation-modal'];
+            const ids = ['member-detail-modal','member-form-modal','relation-modal','cloud-modal'];
             for (const id of ids) byField(id).addEventListener('click', e => {
                 if (e.target === e.currentTarget) hideDialog(id);
             });
@@ -4470,6 +4694,19 @@ hr{height:0;border-top-width:1px}
             updateStorageNote();
         }
 
+        function setEditMode(enabled, announce = true) {
+            isAdminMode = Boolean(enabled);
+            const mode = byField('admin-mode-toggle');
+            mode.setAttribute('aria-pressed', String(isAdminMode));
+            byField('admin-status-label').textContent = isAdminMode ? 'Đang chỉnh sửa' : 'Chế độ xem';
+            byField('admin-status-dot').className = 'w-2.5 h-2.5 rounded-full ' + (isAdminMode ? 'bg-emerald-400' : 'bg-gray-400');
+            byField('admin-lock-icon').className = 'fa-solid ' + (isAdminMode ? 'fa-lock-open text-emerald-300' : 'fa-lock text-dong-light');
+            document.querySelectorAll('.admin-only-btn').forEach(button => button.classList.toggle('hidden', !isAdminMode));
+            if (!isAdminMode) byField('event-schedule-panel').open = false;
+            if (announce) showToast(isAdminMode ? (cloud.mode === 'draft' ? 'Đang biên tập bản nháp.' : 'Đã bật chỉnh sửa trên thiết bị này.')
+                : 'Đã chuyển về chế độ xem.', 'info');
+        }
+
         document.addEventListener('DOMContentLoaded', () => {
             loadAllData();
             refreshAllViews();
@@ -4477,6 +4714,8 @@ hr{height:0;border-top-width:1px}
             startCountdownTimer();
             initPanZoomControls();
             initDialogNavigation();
+            bindCloudActions();
+            refreshCloudUI();
             requestAnimationFrame(centerTreeOnRoot);
 
             byField('undo-btn').addEventListener('click', restoreUndo);
@@ -4550,15 +4789,8 @@ hr{height:0;border-top-width:1px}
             });
 
             byField('admin-mode-toggle').addEventListener('click', () => {
-                isAdminMode = !isAdminMode;
-                const mode = byField('admin-mode-toggle');
-                mode.setAttribute('aria-pressed', String(isAdminMode));
-                byField('admin-status-label').textContent = isAdminMode ? 'Đang chỉnh sửa' : 'Chế độ xem';
-                byField('admin-status-dot').className = 'w-2.5 h-2.5 rounded-full ' + (isAdminMode ? 'bg-emerald-400' : 'bg-gray-400');
-                byField('admin-lock-icon').className = 'fa-solid ' + (isAdminMode ? 'fa-lock-open text-emerald-300' : 'fa-lock text-dong-light');
-                document.querySelectorAll('.admin-only-btn').forEach(button => button.classList.toggle('hidden', !isAdminMode));
-                if (!isAdminMode) byField('event-schedule-panel').open = false;
-                showToast(isAdminMode ? 'Đã bật chỉnh sửa trên thiết bị này.' : 'Đã chuyển về chế độ xem.', 'info');
+                if (cloud.publishing || cloud.mode === 'shared') return;
+                setEditMode(!isAdminMode);
             });
 
             // Culture Tabs
@@ -4657,7 +4889,11 @@ hr{height:0;border-top-width:1px}
             document.addEventListener('click', e => {
                 if (!e.target.closest('#data-menu-dropdown,#btn-data-menu')) setDataMenu(false);
             });
-            byField('btn-export-json').addEventListener('click', () => { setDataMenu(false); downloadBackup(); });
+            byField('btn-export-json').addEventListener('click', () => {
+                if (cloud.mode === 'shared' || cloud.publishing) return;
+                setDataMenu(false);
+                downloadBackup();
+            });
             byField('btn-import-json').addEventListener('click', () => {
                 if (!isAdminMode) return;
                 setDataMenu(false);
@@ -4730,6 +4966,815 @@ hr{height:0;border-top-width:1px}
                 if (storageMode !== 'temporary') showToast('Đã lưu lời tri ân.');
             });
         });
+    </script>
+    <script>
+        // Cấu hình Firebase Web do chủ dự án cung cấp. SDK chỉ tải khi mở kho chung.
+        const firebaseConfig = Object.freeze({
+            apiKey: "AIzaSyDnd55BsgONiRhu9pAsn49xBJvy86uez-w",
+            authDomain: "giaphavodinh.firebaseapp.com",
+            projectId: "giaphavodinh",
+            storageBucket: "giaphavodinh.firebasestorage.app",
+            messagingSenderId: "683556393562",
+            appId: "1:683556393562:web:232ff3e3437b516de03e63",
+            measurementId: "G-R63LW79SNT"
+        });
+        const FIREBASE_SDK = 'https://www.gstatic.com/firebasejs/13.5.1/';
+        const CLOUD_SCHEMA_VERSION = 1;
+        const CHUNK_CHARACTERS = 144000;
+        const CHUNKS_PER_BATCH = 8;
+
+        function splitCloudSnapshot(data) {
+            const json = JSON.stringify(data);
+            const chunks = [];
+            for (let offset = 0; offset < json.length;) {
+                let end = Math.min(offset + CHUNK_CHARACTERS, json.length);
+                if (end < json.length && /[\uD800-\uDBFF]/.test(json[end - 1])) end--;
+                chunks.push({ index:chunks.length, text:json.slice(offset, end) });
+                offset = end;
+            }
+            return chunks;
+        }
+
+        function readCloudChunks(chunks, expectedCount) {
+            if (!Number.isInteger(expectedCount) || expectedCount < 1 || expectedCount > 5000 || chunks.length !== expectedCount) {
+                throw new Error('Bản gia phả tải về chưa đủ dữ liệu.');
+            }
+            const ordered = chunks.slice().sort((a,b) => a.index - b.index);
+            if (ordered.some((chunk, index) => chunk.index !== index || typeof chunk.text !== 'string' || !chunk.text)) {
+                throw new Error('Các phần dữ liệu gia phả không khớp.');
+            }
+            const data = JSON.parse(ordered.map(chunk => chunk.text).join(''));
+            const normalized = sanitizeFamilyData(data?.familyData, true);
+            if (!normalized) throw new Error('Bản gia phả chứa quan hệ hoặc hồ sơ chưa hợp lệ.');
+            return {
+                familyData:normalized,
+                eventSchedule:sanitizeEventSchedule(data.eventSchedule),
+                guestbookData:sanitizeGuestbook(data.guestbookData) || [],
+                incenseCount:safeIncense(data.incenseCount ?? 0)
+            };
+        }
+
+        function createPublishedSnapshot(draft) {
+            const familyData = sanitizeFamilyData(draft.familyData, true);
+            if (!familyData) throw new Error('Hãy kiểm tra lại hồ sơ và liên kết cha mẹ trước khi đăng.');
+            const eventSchedule = sanitizeEventSchedule(draft.eventSchedule);
+            const deceased = member => member.deathYear && normalizeSearch(member.deathYear) !== 'nay';
+            const year = input => (String(input ?? '').match(/\b(?:1[0-9]{3}|20[0-9]{2}|21[0-9]{2})\b/) || [])[0] || '';
+            const memorial = value => {
+                const date = parseMemorialDate(value);
+                return date ? String(date.day).padStart(2,'0') + '/' + String(date.month).padStart(2,'0')
+                    + (date.leap ? ' nhuận' : '') + ' ÂL' : '';
+            };
+            const publicFamilyData = familyData.map(member => {
+                const isHistorical = deceased(member);
+                return {
+                    id:member.id, name:member.name, generation:member.generation, parentId:member.parentId, motherId:member.motherId,
+                    gender:member.gender, branch:member.branch, birthOrder:member.birthOrder,
+                    birthYear:isHistorical ? year(member.birthYear) : '',
+                    deathYear:isHistorical ? (year(member.deathYear) || 'Đã mất') : 'Nay',
+                    memorialDate:isHistorical ? memorial(member.memorialDate) : '',
+                    spouses:spouseList(member).map(spouse => ({
+                        id:spouse.id, name:spouse.name, title:spouse.title,
+                        deathYear:deceased(spouse) ? year(spouse.deathYear) : '', memorialDate:memorial(spouse.memorialDate)
+                    }))
+                };
+            });
+            const incenseCount = safeIncense(draft.incenseCount ?? 0);
+            return {
+                count:familyData.length,
+                approved:snapshotWith(familyData, eventSchedule, sanitizeGuestbook(draft.guestbookData) || [], incenseCount),
+                shared:snapshotWith(publicFamilyData, eventSchedule, [], incenseCount)
+            };
+        }
+
+        function snapshotWith(familyData, eventSchedule, guestbookData, incenseCount) {
+            return { familyData, eventSchedule, guestbookData, incenseCount };
+        }
+
+        async function connectFamilyFirebase() {
+            const [appSdk, authSdk, firestoreSdk] = await Promise.all([
+                import(FIREBASE_SDK + 'firebase-app.js'),
+                import(FIREBASE_SDK + 'firebase-auth.js'),
+                import(FIREBASE_SDK + 'firebase-firestore.js')
+            ]);
+            const appName = 'vo-dinh-family-web';
+            const app = appSdk.getApps().find(item => item.name === appName) || appSdk.initializeApp(firebaseConfig, appName);
+            let auth;
+            try {
+                auth = authSdk.initializeAuth(app, {
+                    persistence:[authSdk.browserSessionPersistence, authSdk.inMemoryPersistence]
+                });
+            } catch (error) {
+                if (error.code !== 'auth/already-initialized') throw error;
+                auth = authSdk.getAuth(app);
+            }
+            return createFirebaseFamilyService(authSdk, firestoreSdk, auth, firestoreSdk.getFirestore(app));
+        }
+
+        function createFirebaseFamilyService(a, f, auth, db) {
+            const main = f.doc(db, 'voDinhGiaPha', 'main');
+            const accounts = f.collection(db, 'voDinhAccounts');
+            const versions = f.collection(main, 'versions');
+            const proposals = f.collection(main, 'proposals');
+            const versionDoc = id => f.doc(versions, id);
+            const chunkCollection = (id, secret) => f.collection(versionDoc(id), secret ? 'privateChunks' : 'sharedChunks');
+
+            function watchDocument(reference, update, fail) {
+                return f.onSnapshot(reference, { includeMetadataChanges:true }, snapshot => {
+                    if (!snapshot.metadata.fromCache) update(snapshot.exists() ? snapshot.data() : null);
+                }, fail);
+            }
+
+            async function snapshotForVersion(pointer, privateView) {
+                let count = pointer.sharedChunkCount;
+                if (privateView) {
+                    const manifest = await f.getDocFromServer(versionDoc(pointer.versionId));
+                    if (!manifest.exists() || manifest.data().state !== 'published') throw new Error('Không tìm thấy bản đã duyệt.');
+                    count = manifest.data().privateChunkCount;
+                }
+                const chunks = await f.getDocsFromServer(chunkCollection(pointer.versionId, privateView));
+                return readCloudChunks(chunks.docs.map(doc => doc.data()), count);
+            }
+
+            async function stageChunks(id, chunks, secret, written) {
+                const output = chunkCollection(id, secret);
+                for (let first = 0; first < chunks.length; first += CHUNKS_PER_BATCH) {
+                    const batch = f.writeBatch(db);
+                    const refs = [];
+                    for (const chunk of chunks.slice(first, first + CHUNKS_PER_BATCH)) {
+                        const ref = f.doc(output, String(chunk.index));
+                        batch.set(ref, chunk);
+                        refs.push(ref);
+                    }
+                    await batch.commit();
+                    written.push(...refs);
+                }
+            }
+
+            async function cleanStagedVersion(manifest, refs) {
+                try {
+                    const version = await f.getDocFromServer(manifest);
+                    if (!version.exists() || version.data().state !== 'staged') return;
+                    for (let first = 0; first < refs.length; first += CHUNKS_PER_BATCH) {
+                        const batch = f.writeBatch(db);
+                        for (const ref of refs.slice(first, first + CHUNKS_PER_BATCH)) batch.delete(ref);
+                        await batch.commit();
+                    }
+                    await f.deleteDoc(manifest);
+                } catch {
+                    // Staging stays private if the network or the user's role changes during publishing.
+                }
+            }
+
+            async function publish(user, draft, basePointer, proposal, note) {
+                const snapshot = createPublishedSnapshot(draft);
+                const shared = splitCloudSnapshot(snapshot.shared);
+                const approved = splitCloudSnapshot(snapshot.approved);
+                const now = f.serverTimestamp;
+                const manifest = f.doc(versions);
+                const written = [];
+                const number = (basePointer?.number || 0) + 1;
+                const baseVersion = basePointer?.versionId || '';
+                const proposalId = proposal?.id || '';
+                const data = {
+                    schemaVersion:CLOUD_SCHEMA_VERSION, number, baseVersion, proposalId, note,
+                    state:'staged', authorUid:user.uid, createdAt:now(),
+                    sharedChunkCount:shared.length, privateChunkCount:approved.length, memberCount:snapshot.count
+                };
+                await f.setDoc(manifest, data);
+                try {
+                    await stageChunks(manifest.id, approved, true, written);
+                    await stageChunks(manifest.id, shared, false, written);
+                    await f.runTransaction(db, async transaction => {
+                        const current = await transaction.get(main);
+                        const existingVersion = current.exists() ? current.data().versionId : '';
+                        if (existingVersion !== baseVersion) {
+                            throw new Error('Kho chung đã có một bản mới. Bản đang biên tập vẫn mở để thầy có thể xuất JSON.');
+                        }
+                        const proposalRef = proposalId ? f.doc(proposals, proposalId) : null;
+                        if (proposalRef) {
+                            const item = await transaction.get(proposalRef);
+                            if (!item.exists() || item.data().status !== 'pending') throw new Error('Đề xuất đã được xử lý.');
+                        }
+                        transaction.update(manifest, { state:'published', publishedAt:now() });
+                        transaction.set(main, {
+                            schemaVersion:CLOUD_SCHEMA_VERSION, versionId:manifest.id, number,
+                            sharedChunkCount:shared.length, memberCount:snapshot.count, publishedBy:user.uid, publishedAt:now()
+                        });
+                        if (proposalRef) transaction.update(proposalRef, {
+                            status:'approved', reviewedBy:user.uid, reviewedAt:now(), decisionVersion:manifest.id, decisionNote:note
+                        });
+                    });
+                } catch (error) {
+                    await cleanStagedVersion(manifest, written);
+                    throw error;
+                }
+                return { versionId:manifest.id, number, sharedChunkCount:shared.length, memberCount:snapshot.count };
+            }
+
+            async function readList(reference, filters) {
+                const result = await f.getDocsFromServer(f.query(reference, ...filters));
+                return result.docs.map(doc => ({ ...doc.data(), id:doc.id }));
+            }
+
+            return {
+                signIn:(email, password) => a.signInWithEmailAndPassword(auth, email, password),
+                signOut:() => a.signOut(auth),
+                resetPassword:email => a.sendPasswordResetEmail(auth, email),
+                watchAuth:handler => a.onAuthStateChanged(auth, handler),
+                watchAccount:(uid, update, fail) => watchDocument(f.doc(accounts,uid), update, fail),
+                watchCurrent:(update, fail) => watchDocument(main, update, fail),
+                readCurrent:async () => {
+                    const current = await f.getDocFromServer(main);
+                    return current.exists() ? current.data() : null;
+                },
+                snapshotForVersion,
+                publish,
+                createProposal:(user, membership, form) => f.addDoc(proposals, {
+                    createdBy:user.uid, createdAt:f.serverTimestamp(), status:'pending',
+                    branch:membership.branch, memberId:form.memberId, memberName:form.memberName,
+                    message:form.message, baseVersion:form.baseVersion
+                }),
+                listProposals:(user, isReviewer) => readList(proposals, isReviewer
+                    ? [f.where('status','==','pending'), f.orderBy('createdAt','asc'), f.limit(50)]
+                    : [f.where('createdBy','==',user.uid), f.orderBy('createdAt','desc'), f.limit(50)]),
+                declineProposal:(user, id, note) => f.updateDoc(f.doc(proposals,id), {
+                    status:'declined', reviewedBy:user.uid, reviewedAt:f.serverTimestamp(), decisionVersion:'', decisionNote:note
+                }),
+                listAccounts:() => readList(accounts, [f.orderBy('displayName'), f.limit(100)]),
+                updateAccount:(id, values) => f.setDoc(f.doc(accounts,id), values),
+                listVersions:() => readList(versions, [f.orderBy('number','desc'), f.limit(40)])
+            };
+        }
+
+        const cloud = {
+            mode:'local', client:null, connecting:null, authReady:false, user:null, membership:null, pointer:null, pointerReady:false,
+            localWorkspace:null, draft:null, loadedVersion:null, wantShared:false, epoch:0, loadID:0, publishing:false,
+            stopAccount:null, stopCurrent:null, queue:[], history:[], accounts:[]
+        };
+        const cloudRoles = { viewer:'Xem', editor:'Gửi đề xuất', admin:'Duyệt và quản trị' };
+
+        function cloudCanUse() {
+            return Boolean(cloud.membership?.active && cloudRoles[cloud.membership.role]);
+        }
+
+        function cloudIsReviewer() {
+            return cloudCanUse() && cloud.membership.role === 'admin';
+        }
+
+        function cloudMessage(text, tone = 'info') {
+            const message = byField('cloud-feedback');
+            message.textContent = text;
+            message.dataset.tone = tone;
+            message.classList.toggle('hidden', !text);
+        }
+
+        function friendlyCloudError(error) {
+            const codes = {
+                'auth/invalid-credential':'Email hoặc mật khẩu chưa đúng.',
+                'auth/wrong-password':'Email hoặc mật khẩu chưa đúng.',
+                'auth/user-not-found':'Email hoặc mật khẩu chưa đúng.',
+                'auth/operation-not-allowed':'Phương thức Email/Mật khẩu chưa được bật trong Firebase Authentication.',
+                'auth/unauthorized-domain':'Tên miền của trang chưa được phép trong Firebase Authentication.',
+                'auth/network-request-failed':'Không kết nối được Firebase. Hãy kiểm tra mạng rồi thử lại.',
+                'auth/user-disabled':'Tài khoản Firebase đã bị khóa.',
+                'auth/too-many-requests':'Đăng nhập quá nhiều lần. Hãy thử lại sau ít phút.',
+                'permission-denied':'Tài khoản chưa có quyền thực hiện thao tác này. Hãy kiểm tra quyền và Firestore Rules.',
+                'unavailable':'Kho chung chưa kết nối được. Hãy thử lại khi có mạng.',
+                'failed-precondition':'Kiểm tra cơ sở dữ liệu Firestore và trạng thái chỉ mục trong Firebase Console.',
+                'resource-exhausted':'Firebase đang giới hạn thao tác. Hãy kiểm tra hạn mức của dự án.',
+                'not-found':'Chưa tìm thấy dữ liệu. Hãy kiểm tra cơ sở dữ liệu Firestore của dự án.'
+            };
+            if (codes[error?.code]) return codes[error.code];
+            if (error instanceof TypeError) return 'Không tải được kết nối Firebase. Hãy mở trang bằng trình duyệt có Internet.';
+            return error?.code ? 'Firebase chưa hoàn tất thao tác. Hãy kiểm tra kết nối và thiết lập dự án.' :
+                error?.message || 'Chưa hoàn tất thao tác. Hãy thử lại.';
+        }
+
+        function showCloudPart(id, show) {
+            byField(id).classList.toggle('hidden', !show);
+        }
+
+        function captureWorkspace() {
+            return { familyData, guestbookData, incenseCount, eventSchedule, undoSnapshot, storageMode, editing:isAdminMode };
+        }
+
+        function currentFamilySnapshot() {
+            return snapshotWith(familyData, eventSchedule, guestbookData, incenseCount);
+        }
+
+        function applyWorkspace(data, mode) {
+            if (cloud.mode === 'local' && mode !== 'local') cloud.localWorkspace = captureWorkspace();
+            cloud.mode = mode;
+            ({ familyData, guestbookData, incenseCount, eventSchedule } = data);
+            undoSnapshot = data.undoSnapshot || null;
+            if (mode === 'local') storageMode = data.storageMode;
+            byField('undo-btn').classList.toggle('hidden', !undoSnapshot);
+            setEditMode(mode === 'draft' || (mode === 'local' && data.editing), false);
+            redrawAfterImport();
+            refreshCloudUI();
+        }
+
+        function restoreDeviceWorkspace() {
+            cloud.loadID++;
+            cloud.loadedVersion = null;
+            if (cloud.mode !== 'local' && cloud.localWorkspace) {
+                closeMemberFormModal();
+                closeMemberDetailModal();
+                applyWorkspace(cloud.localWorkspace, 'local');
+                cloud.localWorkspace = null;
+            }
+            cloud.draft = null;
+            cloud.wantShared = false;
+            refreshCloudUI();
+        }
+
+        function canLeaveDraft() {
+            return cloud.mode !== 'draft' || !cloud.draft?.dirty ||
+                window.confirm('Bỏ các chỉnh sửa của bản nháp chưa đăng? Thầy có thể xuất JSON trước khi rời bản nháp.');
+        }
+
+        function updateCloudNote() {
+            if (cloud.mode === 'shared') return cloud.pointer
+                ? 'Bản dùng chung đã duyệt. Thông tin riêng chỉ mở trong bản biên tập của người duyệt.'
+                : 'Kho chung chưa có bản gia phả được duyệt.';
+            if (cloud.mode === 'draft') return 'Bản nháp của phiên hiện tại. Dùng Dữ liệu để xuất JSON nếu cần giữ bản đang sửa.';
+            return '';
+        }
+
+        function refreshCloudUI() {
+            const active = cloudCanUse();
+            const reviewer = cloudIsReviewer();
+            const contributor = active && cloud.membership.role === 'editor';
+            const isDraft = cloud.mode === 'draft';
+            const isShared = cloud.mode === 'shared';
+            const ready = cloud.pointerReady && Boolean(cloud.pointer);
+            const localNote = cloud.user && !active ? 'Đang chờ người quản trị cấp quyền.' : 'Mở kho chung để xem bản đã duyệt.';
+            const conflict = isDraft && cloud.pointerReady && (cloud.pointer?.versionId || '') !== (cloud.draft?.basePointer?.versionId || '');
+
+            byField('cloud-mode-title').textContent = isDraft ? 'Bản nháp người duyệt' : isShared ? 'Gia phả dùng chung' : 'Gia phả trên thiết bị';
+            byField('cloud-mode-description').textContent = isDraft
+                ? (conflict ? 'Đã có bản mới trên kho chung. Có thể xuất bản nháp ra JSON.' : 'Hồ sơ được ghi vào kho chung sau khi đăng.')
+                : isShared ? (ready ? 'Bản ' + cloud.pointer.number + ' · ' + cloud.pointer.memberCount + ' hồ sơ' : 'Đang chờ bản gia phả đầu tiên.')
+                    : localNote;
+            document.body.classList.toggle('cloud-read-mode', isShared);
+            document.body.classList.toggle('cloud-draft-mode', isDraft);
+            showCloudPart('cloud-draft-controls', isDraft);
+            showCloudPart('cloud-empty-state', isShared && !familyData.length);
+            const currentProfile = familyData.find(member => member.id === activeDetailMemberId);
+            showCloudPart('cloud-propose-profile', contributor && isShared && currentProfile?.branch === cloud.membership.branch);
+            showCloudPart('cloud-session', Boolean(cloud.user));
+            showCloudPart('cloud-waiting-role', Boolean(cloud.user) && !active);
+            showCloudPart('cloud-open-actions', active);
+            showCloudPart('cloud-contributor-panel', contributor && ready && isShared);
+            showCloudPart('cloud-reviewer-panel', reviewer);
+            showCloudPart('cloud-draft-panel', reviewer && isDraft);
+            showCloudPart('cloud-login-form', Boolean(cloud.client && cloud.authReady && !cloud.user));
+            showCloudPart('cloud-connection-loading', Boolean(cloud.connecting || (cloud.client && !cloud.authReady)));
+            const branches = [...new Set(familyData.map(member => member.branch))].filter(Boolean);
+            byField('cloud-branch-list').innerHTML = branches.map(branch =>
+                '<option value="' + escapeHTML(branch) + '"></option>').join('');
+            byField('cloud-session-role').textContent = active ? cloudRoles[cloud.membership.role] : 'Chờ cấp quyền';
+            byField('cloud-session-email').textContent = cloud.user?.email || '';
+            byField('cloud-current-uid').value = cloud.user?.uid || '';
+            byField('cloud-session-version').textContent = ready ? 'Bản ' + cloud.pointer.number + ' · ' + cloud.pointer.memberCount + ' hồ sơ' : '';
+            byField('cloud-show-tree').disabled = cloud.publishing;
+            byField('cloud-return-local').disabled = cloud.publishing;
+            byField('cloud-sign-out').disabled = cloud.publishing;
+            byField('cloud-draft-from-shared').disabled = !ready || cloud.publishing;
+            byField('cloud-draft-from-local').disabled = cloud.publishing;
+            byField('cloud-publish').disabled = conflict || cloud.publishing;
+            byField('cloud-draft-proposal').textContent = cloud.draft?.proposal ?
+                'Đang xử lý đề xuất về ' + (cloud.draft.proposal.memberName || 'hồ sơ mới') + ' · ' + cloud.draft.proposal.message : '';
+            updateStorageNote();
+        }
+
+        async function loadSharedWorkspace(pointer, { silent = false } = {}) {
+            if (!cloudCanUse()) return false;
+            const epoch = cloud.epoch;
+            const loadID = ++cloud.loadID;
+            if (cloud.mode === 'shared' && cloud.loadedVersion === (pointer?.versionId || '')) {
+                refreshCloudUI();
+                return true;
+            }
+            let data;
+            try {
+                data = pointer ? await cloud.client.snapshotForVersion(pointer, false) : snapshotWith([], null, [], 0);
+            } catch (error) {
+                if (!silent || cloud.wantShared) cloudMessage(friendlyCloudError(error), 'error');
+                return false;
+            }
+            if (loadID !== cloud.loadID || epoch !== cloud.epoch || !cloudCanUse() ||
+                (cloud.mode === 'draft' && silent) ||
+                (cloud.pointerReady && (cloud.pointer?.versionId || '') !== (pointer?.versionId || ''))) return false;
+            cloud.draft = null;
+            cloud.loadedVersion = pointer?.versionId || '';
+            closeMemberFormModal();
+            closeMemberDetailModal();
+            applyWorkspace(data, 'shared');
+            updateProposalSelector();
+            return true;
+        }
+
+        function stopCloudWatch(watch) {
+            const stop = cloud[watch];
+            cloud[watch] = null;
+            if (stop) stop();
+        }
+
+        function onCloudAccount(membership, epoch) {
+            if (epoch !== cloud.epoch) return;
+            const previousRole = cloud.membership?.role;
+            const formerBranch = cloud.membership?.branch;
+            cloud.membership = membership;
+            if (!cloudCanUse()) {
+                const stayInterested = cloud.wantShared;
+                stopCloudWatch('stopCurrent');
+                cloud.pointer = null;
+                cloud.pointerReady = false;
+                restoreDeviceWorkspace();
+                cloud.wantShared = stayInterested;
+                cloudMessage('Tài khoản đang chờ cấp quyền hoặc đã được thu hồi quyền truy cập.');
+                refreshCloudUI();
+                return;
+            }
+            if (previousRole && (previousRole !== membership.role || formerBranch !== membership.branch)) {
+                const reopenShared = cloud.wantShared || cloud.mode === 'shared';
+                restoreDeviceWorkspace();
+                cloud.wantShared = reopenShared;
+            }
+            cloudMessage('');
+            if (!cloud.stopCurrent) {
+                cloud.stopCurrent = cloud.client.watchCurrent(pointer => {
+                    if (epoch !== cloud.epoch || !cloudCanUse()) return;
+                    cloud.pointer = pointer;
+                    cloud.pointerReady = true;
+                    refreshCloudUI();
+                    if (cloud.mode === 'shared' || (cloud.wantShared && cloud.mode === 'local')) {
+                        loadSharedWorkspace(pointer, { silent:true });
+                    }
+                }, error => {
+                    if (epoch !== cloud.epoch) return;
+                    restoreDeviceWorkspace();
+                    cloudMessage(friendlyCloudError(error), 'error');
+                });
+            } else if (cloud.wantShared && cloud.mode === 'local' && cloud.pointerReady) {
+                loadSharedWorkspace(cloud.pointer);
+            }
+            refreshCloudUI();
+        }
+
+        function onCloudUser(user) {
+            const epoch = ++cloud.epoch;
+            cloud.authReady = true;
+            const keepInterest = cloud.wantShared;
+            stopCloudWatch('stopAccount');
+            stopCloudWatch('stopCurrent');
+            restoreDeviceWorkspace();
+            cloud.wantShared = keepInterest;
+            cloud.user = user;
+            cloud.membership = null;
+            cloud.pointer = null;
+            cloud.pointerReady = false;
+            cloud.queue = [];
+            cloud.history = [];
+            cloud.accounts = [];
+            for (const id of ['cloud-admin-proposals','cloud-editor-proposals','cloud-history-list','cloud-accounts-list']) byField(id).textContent = '';
+            byField('cloud-account-form').reset();
+            byField('cloud-proposal-form').reset();
+            byField('cloud-publish-note').value = '';
+            if (user) {
+                cloudMessage('Đang kiểm tra quyền truy cập…');
+                cloud.stopAccount = cloud.client.watchAccount(user.uid, profile => onCloudAccount(profile, epoch), error => {
+                    if (epoch !== cloud.epoch) return;
+                    cloud.membership = null;
+                    restoreDeviceWorkspace();
+                    cloudMessage(friendlyCloudError(error), 'error');
+                });
+            } else {
+                byField('cloud-password').value = '';
+                cloudMessage('');
+            }
+            refreshCloudUI();
+        }
+
+        function supportedCloudOrigin() {
+            return location.protocol === 'https:' || (location.protocol === 'http:' &&
+                ['localhost','127.0.0.1','[::1]'].includes(location.hostname));
+        }
+
+        async function openCloudDialog() {
+            showDialog('cloud-modal','cloud-close');
+            if (!supportedCloudOrigin()) {
+                cloudMessage('Kho chung mở trên địa chỉ web HTTPS. Tệp HTML này vẫn mở và sửa được dữ liệu trên thiết bị.');
+                return;
+            }
+            if (cloud.client || cloud.connecting) {
+                refreshCloudUI();
+                return;
+            }
+            cloud.wantShared = true;
+            cloudMessage('');
+            showCloudPart('cloud-connection-loading', true);
+            cloud.connecting = connectFamilyFirebase();
+            try {
+                cloud.client = await cloud.connecting;
+                cloud.client.watchAuth(onCloudUser);
+            } catch (error) {
+                cloudMessage(friendlyCloudError(error), 'error');
+            } finally {
+                cloud.connecting = null;
+                showCloudPart('cloud-connection-loading', false);
+                refreshCloudUI();
+            }
+        }
+
+        async function cloudAction(control, task) {
+            if (control?.disabled) return;
+            const epoch = cloud.epoch;
+            if (control) control.disabled = true;
+            try {
+                await task();
+            } catch (error) {
+                if (epoch === cloud.epoch) cloudMessage(friendlyCloudError(error), 'error');
+            } finally {
+                if (control) control.disabled = false;
+                refreshCloudUI();
+            }
+        }
+
+        async function openPublishedTree() {
+            if (!cloudCanUse() || cloud.publishing || !canLeaveDraft()) return;
+            const epoch = cloud.epoch;
+            const pointer = await cloud.client.readCurrent();
+            if (epoch !== cloud.epoch || !cloudCanUse()) return;
+            cloud.pointer = pointer;
+            cloud.pointerReady = true;
+            cloud.wantShared = true;
+            if (await loadSharedWorkspace(pointer)) {
+                hideDialog('cloud-modal');
+                byField('cay-gia-pha').scrollIntoView({block:'start'});
+            }
+        }
+
+        async function beginCloudDraft(choice, proposal = null) {
+            if (!cloudIsReviewer() || cloud.publishing || !canLeaveDraft()) return;
+            const epoch = cloud.epoch;
+            const base = await cloud.client.readCurrent();
+            if (epoch !== cloud.epoch || !cloudIsReviewer()) return;
+            cloud.pointer = base;
+            cloud.pointerReady = true;
+            let data;
+            if (choice === 'device') {
+                const original = cloud.mode === 'local' ? captureWorkspace() : cloud.localWorkspace;
+                data = JSON.parse(JSON.stringify(snapshotWith(original.familyData,original.eventSchedule,original.guestbookData,original.incenseCount)));
+            } else {
+                const source = choice === 'current' ? base : choice;
+                if (!source) throw new Error('Kho chung chưa có bản để biên tập. Hãy tạo bản từ dữ liệu trên thiết bị.');
+                data = await cloud.client.snapshotForVersion(source, true);
+            }
+            if (epoch !== cloud.epoch || !cloudIsReviewer()) return;
+            cloud.loadID++;
+            cloud.draft = { basePointer:base, proposal, dirty:choice !== 'current' };
+            cloud.wantShared = false;
+            applyWorkspace(data, 'draft');
+            byField('cloud-publish-note').value = '';
+            hideDialog('cloud-modal');
+            byField('cay-gia-pha').scrollIntoView({block:'start'});
+            if (proposal) {
+                if (!proposal.memberId) openMemberFormModal('add');
+                else if (familyData.some(member => member.id === proposal.memberId)) openMemberFormModal('edit', proposal.memberId);
+                else showToast('Đề xuất trỏ đến hồ sơ chưa có trong bản đang biên tập.', 'info');
+            }
+        }
+
+        async function publishCloudDraft(note) {
+            if (!cloudIsReviewer() || cloud.mode !== 'draft' || !cloud.draft || cloud.publishing) return;
+            if (!cloud.pointerReady || (cloud.pointer?.versionId || '') !== (cloud.draft.basePointer?.versionId || '')) {
+                throw new Error('Kho chung đã có bản mới. Hãy xuất bản nháp JSON và đối chiếu trước khi đăng.');
+            }
+            const body = currentFamilySnapshot();
+            const label = cloud.draft.proposal ? 'Đăng bản mới và duyệt đề xuất?' : 'Đăng bản gia phả này vào kho chung?';
+            if (!window.confirm(label + ' Bản dùng chung sẽ có ' + body.familyData.length + ' hồ sơ.')) return;
+            const epoch = cloud.epoch;
+            const user = cloud.user;
+            const { basePointer, proposal } = cloud.draft;
+            cloud.publishing = true;
+            cloudMessage('Đang tải các hồ sơ và đăng bản đã duyệt…');
+            refreshCloudUI();
+            try {
+                const result = await cloud.client.publish(user, body, basePointer, proposal, note);
+                if (epoch !== cloud.epoch || !cloudIsReviewer()) return;
+                cloud.pointer = result;
+                cloud.pointerReady = true;
+                cloud.wantShared = true;
+                if (await loadSharedWorkspace(result)) cloudMessage('Đã đăng gia phả chung bản ' + result.number + '.');
+                else cloudMessage('Đã đăng gia phả chung bản ' + result.number + '. Mở lại kho chung để tải bản mới.');
+                if (proposal) await refreshProposalList(true);
+            } finally {
+                cloud.publishing = false;
+                refreshCloudUI();
+            }
+        }
+
+        function updateProposalSelector(preselected) {
+            const select = byField('cloud-proposal-person');
+            const selected = preselected ?? select.value;
+            const branch = cloud.membership?.branch;
+            const allowed = cloud.mode === 'shared' ? familyData.filter(member => member.branch === branch) : [];
+            allowed.sort((a,b) => a.generation - b.generation || a.name.localeCompare(b.name, 'vi'));
+            select.innerHTML = '<option value="">Đề xuất thêm hồ sơ</option>' + allowed.map(member =>
+                '<option value="' + member.id + '">' + escapeHTML(member.name) + ' · ' + generationLabel(member.generation) + '</option>').join('');
+            if (allowed.some(member => member.id === selected)) select.value = selected;
+            byField('cloud-contributor-branch').textContent = branch ? 'Chi phái phụ trách · ' + branch : '';
+        }
+
+        function cloudDate(stamp) {
+            const date = stamp?.toDate?.();
+            return date ? date.toLocaleString('vi-VN', { timeZone:'Asia/Ho_Chi_Minh' }) : '';
+        }
+
+        async function refreshProposalList(reviewer) {
+            if (!cloudCanUse() || (reviewer && !cloudIsReviewer())) return;
+            const epoch = cloud.epoch;
+            const user = cloud.user;
+            const items = await cloud.client.listProposals(user, reviewer);
+            if (epoch !== cloud.epoch || !cloudCanUse() || (reviewer && !cloudIsReviewer())) return;
+            if (reviewer) cloud.queue = items;
+            const statuses = { pending:'Chờ duyệt', approved:'Đã duyệt', declined:'Đã phản hồi' };
+            byField(reviewer ? 'cloud-admin-proposals' : 'cloud-editor-proposals').innerHTML = items.length
+                ? items.map(item => {
+                    const title = item.memberName || 'Đề xuất thêm hồ sơ';
+                    const context = [item.branch, statuses[item.status], cloudDate(item.createdAt)].filter(Boolean).join(' · ');
+                    return '<article><strong>' + escapeHTML(title) + '</strong><p class="cloud-list-meta">' + escapeHTML(context) +
+                        '</p><p class="cloud-list-message">' + escapeHTML(item.message) + '</p>' +
+                        (item.decisionNote ? '<p class="cloud-list-meta">' + escapeHTML(item.decisionNote) + '</p>' : '') +
+                        (reviewer ? '<div class="cloud-actions"><button type="button" data-proposal-edit="' + escapeHTML(item.id) +
+                            '">Biên tập theo đề xuất</button><button type="button" data-proposal-decline="' +
+                            escapeHTML(item.id) + '">Từ chối</button></div>' : '') + '</article>';
+                }).join('') : '<p>Chưa có đề xuất trong mục này.</p>';
+        }
+
+        async function refreshCloudHistory() {
+            if (!cloudIsReviewer()) return;
+            const epoch = cloud.epoch;
+            const records = await cloud.client.listVersions();
+            if (epoch !== cloud.epoch || !cloudIsReviewer()) return;
+            cloud.history = records.filter(item => item.state === 'published').slice(0, 20);
+            byField('cloud-history-list').innerHTML = cloud.history.length ? cloud.history.map(item =>
+                '<article><strong>Bản ' + item.number + ' · ' + item.memberCount + ' hồ sơ</strong><p class="cloud-list-meta">' +
+                escapeHTML(cloudDate(item.publishedAt)) + '</p><p>' + escapeHTML(item.note) +
+                '</p><button type="button" data-history-edit="' + escapeHTML(item.id) + '">Mở làm bản nháp</button></article>'
+            ).join('') : '<p>Chưa có bản xuất bản.</p>';
+        }
+
+        async function refreshCloudAccounts() {
+            if (!cloudIsReviewer()) return;
+            const epoch = cloud.epoch;
+            const records = await cloud.client.listAccounts();
+            if (epoch !== cloud.epoch || !cloudIsReviewer()) return;
+            cloud.accounts = records;
+            byField('cloud-accounts-list').innerHTML = records.length ? records.map(account =>
+                '<article><strong>' + escapeHTML(account.displayName || account.id) + '</strong><p class="cloud-list-meta">' +
+                escapeHTML([cloudRoles[account.role], account.branch, account.active ? 'Đang có quyền' : 'Đã thu hồi'].filter(Boolean).join(' · ')) +
+                '</p>' + (account.id === cloud.user.uid ? '' : '<button type="button" data-account-edit="' +
+                escapeHTML(account.id) + '">Sửa quyền</button>') + '</article>'
+            ).join('') : '<p>Chưa có tài khoản được liệt kê.</p>';
+        }
+
+        function bindCloudActions() {
+            const button = (id, task) => byField(id).addEventListener('click', () => cloudAction(byField(id), task));
+            const submit = (form, id, task) => byField(form).addEventListener('submit', e => {
+                e.preventDefault();
+                cloudAction(byField(id), task);
+            });
+            button('cloud-open', openCloudDialog);
+            button('cloud-draft-controls', openCloudDialog);
+            button('cloud-close', () => hideDialog('cloud-modal'));
+            submit('cloud-login-form','cloud-sign-in', async () => {
+                if (!cloud.client) return;
+                cloud.wantShared = true;
+                cloudMessage('Đang đăng nhập…');
+                try {
+                    await cloud.client.signIn(byField('cloud-email').value.trim(), byField('cloud-password').value);
+                } finally {
+                    byField('cloud-password').value = '';
+                }
+            });
+            button('cloud-password-reset', async () => {
+                const email = byField('cloud-email');
+                if (!email.reportValidity()) return;
+                await cloud.client.resetPassword(email.value.trim());
+                cloudMessage('Yêu cầu đặt lại mật khẩu đã được gửi.');
+            });
+            button('cloud-sign-out', async () => {
+                if (cloud.publishing || !canLeaveDraft()) return;
+                await cloud.client.signOut();
+            });
+            button('cloud-copy-uid', async () => {
+                const field = byField('cloud-current-uid');
+                if (navigator.clipboard?.writeText) {
+                    try { await navigator.clipboard.writeText(field.value); cloudMessage('Đã sao chép UID.'); return; }
+                    catch { /* Keep manual selection available. */ }
+                }
+                field.select();
+                cloudMessage('Đã chọn UID để sao chép.');
+            });
+            button('cloud-show-tree', openPublishedTree);
+            button('cloud-return-local', () => {
+                if (cloud.publishing || !canLeaveDraft()) return;
+                restoreDeviceWorkspace();
+                hideDialog('cloud-modal');
+            });
+            button('cloud-draft-from-shared', () => beginCloudDraft('current'));
+            button('cloud-draft-from-local', () => beginCloudDraft('device'));
+            submit('cloud-publish-form','cloud-publish', () => publishCloudDraft(cleanText(byField('cloud-publish-note').value,400)));
+            button('cloud-propose-profile', async () => {
+                if (cloud.membership?.role !== 'editor' || cloud.mode !== 'shared') return;
+                const member = familyData.find(person => person.id === activeDetailMemberId);
+                if (!member || member.branch !== cloud.membership.branch) return;
+                closeMemberDetailModal();
+                await openCloudDialog();
+                updateProposalSelector(member.id);
+                byField('cloud-proposal-message').focus();
+            });
+            submit('cloud-proposal-form','cloud-send-proposal', async () => {
+                if (cloud.membership?.role !== 'editor' || cloud.mode !== 'shared' || !cloud.loadedVersion) return;
+                const memberId = byField('cloud-proposal-person').value;
+                const member = familyData.find(person => person.id === memberId && person.branch === cloud.membership.branch);
+                if (memberId && !member) throw new Error('Hãy chọn một hồ sơ thuộc chi thầy phụ trách.');
+                const message = cleanText(byField('cloud-proposal-message').value,2000);
+                if (!message) throw new Error('Hãy ghi nội dung đề xuất.');
+                await cloud.client.createProposal(cloud.user, cloud.membership, {
+                    memberId, memberName:member?.name || '', message, baseVersion:cloud.loadedVersion
+                });
+                byField('cloud-proposal-message').value = '';
+                cloudMessage('Đã gửi đề xuất đến người duyệt.');
+                await refreshProposalList(false);
+            });
+            button('cloud-editor-refresh', () => refreshProposalList(false));
+            button('cloud-admin-refresh', () => refreshProposalList(true));
+            button('cloud-history-refresh', refreshCloudHistory);
+            button('cloud-accounts-refresh', refreshCloudAccounts);
+            for (const [id, task] of [
+                ['cloud-review-queue', () => refreshProposalList(true)],
+                ['cloud-release-history', refreshCloudHistory],
+                ['cloud-account-management', refreshCloudAccounts]
+            ]) byField(id).addEventListener('toggle', () => { if (byField(id).open) cloudAction(null, task); });
+            byField('cloud-admin-proposals').addEventListener('click', e => {
+                const control = e.target.closest('button');
+                if (!control || !cloudIsReviewer()) return;
+                const id = control.dataset.proposalEdit || control.dataset.proposalDecline;
+                const proposal = cloud.queue.find(item => item.id === id);
+                if (!proposal) return;
+                cloudAction(control, async () => {
+                    if (control.dataset.proposalEdit) return beginCloudDraft('current', proposal);
+                    const note = window.prompt('Ghi lý do để người gửi biết vì sao đề xuất chưa được chấp nhận.');
+                    if (note === null) return;
+                    await cloud.client.declineProposal(cloud.user, id, cleanText(note,400));
+                    cloudMessage('Đã phản hồi đề xuất.');
+                    await refreshProposalList(true);
+                });
+            });
+            byField('cloud-history-list').addEventListener('click', e => {
+                const control = e.target.closest('[data-history-edit]');
+                const item = control && cloud.history.find(version => version.id === control.dataset.historyEdit);
+                if (item) cloudAction(control, () => beginCloudDraft({ versionId:item.id }));
+            });
+            byField('cloud-accounts-list').addEventListener('click', e => {
+                const control = e.target.closest('[data-account-edit]');
+                const item = control && cloud.accounts.find(account => account.id === control.dataset.accountEdit);
+                if (!item || !cloudIsReviewer()) return;
+                byField('cloud-account-uid').value = item.id;
+                byField('cloud-account-name').value = item.displayName || '';
+                byField('cloud-account-role').value = item.role;
+                byField('cloud-account-branch').value = item.branch || '';
+                byField('cloud-account-active').checked = item.active;
+                byField('cloud-account-role').focus();
+            });
+            submit('cloud-account-form','cloud-account-save', async () => {
+                if (!cloudIsReviewer()) return;
+                const id = byField('cloud-account-uid').value.trim();
+                const displayName = cleanText(byField('cloud-account-name').value,120);
+                const role = byField('cloud-account-role').value;
+                const branch = cleanText(byField('cloud-account-branch').value,80);
+                const active = byField('cloud-account-active').checked;
+                if (!/^[A-Za-z0-9_-]{1,128}$/.test(id) || id === cloud.user.uid) throw new Error('Hãy nhập UID của tài khoản khác.');
+                if (!displayName || !cloudRoles[role] || (role === 'editor' && !branch)) {
+                    throw new Error('Hãy nhập tên và chi phái nếu cấp quyền gửi đề xuất.');
+                }
+                await cloud.client.updateAccount(id, { displayName, role, branch, active });
+                cloudMessage(active ? 'Đã lưu quyền truy cập.' : 'Đã thu hồi quyền truy cập.');
+                byField('cloud-account-form').reset();
+                await refreshCloudAccounts();
+            });
+            window.addEventListener('beforeunload', e => {
+                if (cloud.publishing || (cloud.mode === 'draft' && cloud.draft?.dirty)) {
+                    e.preventDefault();
+                    e.returnValue = '';
+                }
+            });
+        }
     </script>
 </body>
 </html>
